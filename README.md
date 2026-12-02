@@ -48,13 +48,13 @@ What Claude can use in a particular session still depends on the exact tools, gr
 3. Ask Claude to list the LUCH tools it can actually see.
 4. Begin with a read-only task: *“Compare these two documents in my approved project folder. Cite the source of every difference.”*
 
-[Plugin manifest](.claude-plugin/plugin.json) · [MCP configuration](.mcp.json) · [Technical setup](https://luch.lenarsalimov.ru/docs/get-started/)
+[Plugin manifest](.claude-plugin/plugin.json) · [MCP configuration](.mcp.json) · [Technical setup](https://luchone.com/docs/get-started/)
 
 ## Keep the work yours
 
 You choose the material, the device and the scope. Claude can prepare a draft or proposed change; saving, publishing or making an external change remains a separate decision.
 
-I already use LUCH for real work in my own connected environment. The public plugin source is available to inspect; account activation and host-specific onboarding are separate from installing the package. See [service status](https://luch.lenarsalimov.ru/en/status/) and [support](https://luch.lenarsalimov.ru/support/).
+I already use LUCH for real work in my own connected environment. The public plugin source is available to inspect; account activation and host-specific onboarding are separate from installing the package. See [service status](https://luchone.com/en/status/) and [support](https://luchone.com/support/).
 
 <details><summary>For developers and reviewers</summary>
 
