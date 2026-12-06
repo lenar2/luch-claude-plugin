@@ -14,3 +14,29 @@ Use when a user requests a file/folder read, analysis, creation or edit in a dev
 3. Writes should be atomically staged where supported; check path traversal/symlink boundaries and avoid private credentials, secret vaults or unrelated directories.
 4. Ask confirmation for irreversible deletion, sharing/publication and large batches; verify exact modified file by read-back/checksum.
 5. Report `NOT_AVAILABLE` or `DEVICE_OFFLINE` truthfully if no current file provider exists. Server browser temporary downloads must be exported before session release.
+
+---
+
+## Extended professional playbook (RU)
+# Файлы и документы / luch-files
+
+## Когда применять
+Find, read, modify and transfer authorized files, preserving structure and verifying output.
+Ключевые намерения (RU/EN): файл, папка, загрузи документ, сохрани файл, files, folder, upload, download.
+
+## Профессиональный порядок работы
+1. Установить местоположение файла и нужный формат; искать по имени/содержанию, не считать похожие копии оригиналом.
+2. Читать исходник и структуру, при необходимости использовать точный диапазон или страницы.
+3. При изменении выбрать поддерживаемый нативный формат, сохранить оригинал и формулы/оформление, если это требуется.
+4. Проверить, что полученный артефакт открывается, размер и содержание соответствуют запросу.
+5. Для передачи в другое приложение использовать существующий файловый механизм; не придумывать ссылку и не загружать данные без полномочий.
+6. Вернуть проверенный файл либо точную ссылку, различая локальную копию и исходный облачный файл.
+
+## Конечный результат
+Пригодный к использованию файл с проверенной структурой, форматом и местоположением.
+
+## Проверка качества
+Открывается экспорт, сохранены формулы/страницы, восстановление после прерванной загрузки, чужие файлы не читаются.
+
+## Общий принцип
+Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
