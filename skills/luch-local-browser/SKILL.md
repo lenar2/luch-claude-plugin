@@ -5,7 +5,7 @@ description: 'Work in the user-authorized, paired local browser tab or profile w
   пользовательской сессией.'
 ---
 
-**Public Core 0.1.5 availability gate:** This skill is guidance only. Before invoking an operation, verify that the **currently authenticated Claude host** exposes the exact LUCH tool and that the user has the required scoped grant. If absent or unverified, report `NOT_AVAILABLE` or `NOT_RUN` instead of implying access. No private OWNER LUCH fallback is permitted.
+Use the operations exposed by the current host for the authenticated account and selected resource. Report `NOT_AVAILABLE` or `NOT_RUN` when the required operation or grant is missing. Keep the task within the same account.
 
 # LUCH Local Browser — user's existing sessions (optional)
 Use only when the user asks to work in their own browser's logged-in profile or open tabs. Public web navigation should default to LUCH's isolated server browser to minimize exposure.
@@ -15,6 +15,12 @@ Use only when the user asks to work in their own browser's logged-in profile or 
 - Use current available browser capabilities to inspect target, click, type, scroll or screenshot only as needed, then verify outcome. Distinguish DOM element clicks from moving the operating-system mouse cursor; native mouse control requires a separate local companion/OS grant.
 - No hidden indefinite access, no bypass of browser restrictions and no automation of other users' accounts. Ask for confirmation before purchases, publication, form submissions with external effects and sensitive changes.
 - If extension/companion is not installed, online or authenticated, do not invent capabilities or claim automatic cross-browser coverage. Chrome-family first; Firefox requires its own compatibility QA.
+
+## Use the signed-in tab the user selected
+
+For «В открытом кабинете найди статус заказа», bind the paired browser, profile and permitted tab to this task. Verify the service origin and visible workspace or shop label, then find the order by its supplied reference. Check the order page and quote only its status and update time when present. A matched title on another profile is insufficient to select it.
+
+Prefer the tab's accessible controls or text search. If a redirect, modal or user action changes the view, reread the tab and locate the control again. When the tab is closed, inspect the same permitted scope for a replacement and confirm the account and order before resuming. A revoked site grant ends work on that site. A login prompt can be completed by the user through the host's normal flow.
 
 ---
 

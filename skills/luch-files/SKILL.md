@@ -4,7 +4,7 @@ description: 'Find, inspect and edit user-authorized files and folders through L
   backups and precise write boundaries. RU: чтение, поиск, редактирование и проверка файлов.'
 ---
 
-**Public Core 0.1.5 availability gate:** This skill is guidance only. Before invoking an operation, verify that the **currently authenticated Claude host** exposes the exact LUCH tool and that the user has the required scoped grant. If absent or unverified, report `NOT_AVAILABLE` or `NOT_RUN` instead of implying access. No private OWNER LUCH fallback is permitted.
+Use the operations exposed by the current host for the authenticated account and selected resource. Report `NOT_AVAILABLE` or `NOT_RUN` when the required operation or grant is missing. Keep the task within the same account.
 
 # LUCH Files — explicit local or server filesystem permissions
 Use when a user requests a file/folder read, analysis, creation or edit in a device or server connected through LUCH. First discover the available file tools and the target-specific rights.
@@ -14,6 +14,12 @@ Use when a user requests a file/folder read, analysis, creation or edit in a dev
 3. Writes should be atomically staged where supported; check path traversal/symlink boundaries and avoid private credentials, secret vaults or unrelated directories.
 4. Ask confirmation for irreversible deletion, sharing/publication and large batches; verify exact modified file by read-back/checksum.
 5. Report `NOT_AVAILABLE` or `DEVICE_OFFLINE` truthfully if no current file provider exists. Server browser temporary downloads must be exported before session release.
+
+## Edit the intended version and reopen it
+
+For «В отчёте замени заголовок и сохрани таблицы», resolve the named file inside the authorized folder. Use its stable file ID or exact path, modification time and format to distinguish copies. Read the relevant section before editing. Use a format-aware editor for a document with tables or formulas. Preserve structure, formatting and the requested destination.
+
+Where supported, save against the source revision and handle a conflict by re-reading the affected section. For a local replacement, stage the result in the permitted folder and replace only after it opens successfully. Reopen the final file and check the new heading, a representative table or formula and the original file type. If a transfer times out, inspect the destination handle, length or checksum before another upload. Return the verified destination and describe the actual edit.
 
 ---
 

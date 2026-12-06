@@ -14,6 +14,12 @@ Classify before changing state:
 
 Never disable auth, try borrowed credentials, direct connections around LUCH grants, or claim every plugin or host is available. Ask the user to authenticate in the **official Claude/host browser UI**; never request passwords in chat. If an access error persists, provide the exact stage that failed and safe next action.
 
+## Trace a failure to the first failed step
+
+For «У меня всё ещё не открывается сайт», use the actual URL, device, browser and expected first visible element from the request. On that authorized surface, observe the error or time to usable content and note the local time. If an independent isolated browser is useful, repeat the same public read once and label the second location. Distinguish failure to connect, a provider sign-in redirect, a loaded error page and a page that renders without the expected control.
+
+Choose a recovery tied to the first failure: reconnect the same expired session, use an updated tab reference, or wait on an already accepted job as appropriate. For a lost write acknowledgment, read the original resource or job ID. After recovery, rerun the user's original observation and report its outcome. If access to that device is missing, identify the route actually measured and leave device-specific resolution open.
+
 ---
 
 ## Extended professional playbook (RU)

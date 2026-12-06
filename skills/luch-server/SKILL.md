@@ -4,7 +4,7 @@ description: 'Inspect an authorized server and execute bounded low-risk diagnost
   сервера, SSH и терминальные задачи.'
 ---
 
-**Public Core 0.1.5 availability gate:** This skill is guidance only. Before invoking an operation, verify that the **currently authenticated Claude host** exposes the exact LUCH tool and that the user has the required scoped grant. If absent or unverified, report `NOT_AVAILABLE` or `NOT_RUN` instead of implying access. No private OWNER LUCH fallback is permitted.
+Use the operations exposed by the current host for the authenticated account and selected resource. Report `NOT_AVAILABLE` or `NOT_RUN` when the required operation or grant is missing. Keep the task within the same account.
 
 Use server operations only for a server explicitly owned or authorized by the requesting user.
 
@@ -14,6 +14,12 @@ Use server operations only for a server explicitly owned or authorized by the re
 - Never restart production, change firewalls, install services, alter DNS, shut down a node, or attempt failover from an ambiguous user instruction. Such changes require exact scope and a rollback plan.
 - For ambiguous acknowledgment, use job receipts/status if supported; never replay a potentially state-changing operation blindly.
 - A visible service response does **not** prove high availability or failover. Report availability claims only after independent tests.
+
+## Diagnose a website from the requested location
+
+For «Проверь, почему страница моего сайта долго открывается», identify the exact public page and authorized server. Retrieve the smallest relevant observations, such as the serving process status and response time for that page. Record the timestamp, measurement location, final HTTP status, and time to first byte or total response time when the available tool measures them. Keep session startup separate from HTTP latency.
+
+Compare with the page's visible heading in a browser when the request concerns what a visitor sees. If the server responds but that browser never renders the expected content, report both observations and the stage still failing. Use the job handle for pending diagnostics, and stop once the original uncertainty is resolved. A measurement request calls for observation; service changes require an actual repair task.
 
 ---
 

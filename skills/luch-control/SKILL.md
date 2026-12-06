@@ -16,6 +16,12 @@ Use LUCH only when the user requests interaction with their own connected device
 
 **Scope:** only the LUCH tools listed for the current account in this session are available. Local computer, browser, file and service tools depend on device pairing and authorization. iPhone control and service-specific actions are **not general LUCH guarantees**.
 
+## Select a route and preserve the target
+
+Extract the action, object, account or device, and observable finish condition from the request. For «Открой мою таблицу продаж на рабочем ноутбуке», reuse the previously selected device when it still matches. Prefer the linked spreadsheet service for a request about cell values, the paired local tab for a request about that browser's current selection, and the native app for a workbook open only on the named laptop. Read the current grant for the selected surface.
+
+Carry the target identifiers into each dependent call. When the host returns a job ID, poll that job or read the resulting object before a retry. If the first route loses access, preserve any completed read or draft and name the missing grant for the same resource. Report the workbook or sheet and the observed selection, values or edits that answer the request.
+
 ---
 
 ## Extended professional playbook (RU)

@@ -4,7 +4,7 @@ description: 'Operate an explicitly linked and supported user service only throu
   authorized browser workflows; never invent integrations. RU: сервисы, аккаунты, приложения и безопасная автоматизация.'
 ---
 
-**Public Core 0.1.5 availability gate:** This skill is guidance only. Before invoking an operation, verify that the **currently authenticated Claude host** exposes the exact LUCH tool and that the user has the required scoped grant. If absent or unverified, report `NOT_AVAILABLE` or `NOT_RUN` instead of implying access. No private OWNER LUCH fallback is permitted.
+Use the operations exposed by the current host for the authenticated account and selected resource. Report `NOT_AVAILABLE` or `NOT_RUN` when the required operation or grant is missing. Keep the task within the same account.
 # LUCH Services / Сервисы
 Use only when a user asks to operate their own service, SaaS app or existing authorized account.
 - Prefer a verified native service tool with tenant-scoped OAuth, then an isolated browser for public data, then a paired authorized local-browser session only if their login is required.
@@ -12,6 +12,12 @@ Use only when a user asks to operate their own service, SaaS app or existing aut
 - Never ask for a raw password/token in chat and don't exfiltrate cookies, secrets or account recovery codes.
 - Publishing, billing, purchases, deletion, user invitations and account changes need exact target, consequences and explicit authorization.
 - If the account is not connected or tool absent, say so; no unsupported guesses or cross-user operations.
+
+## Resolve a provider record and verify its state
+
+For «Проверь оплату заказа школы», select the linked school account, use the order reference to read its current status, and read the corresponding payment when the exposed service supports that relationship. Keep currency, paid amount and timestamp with the provider's payment reference. Distinguish an open order, a recorded payment and course access. Report the last two independently when both were requested. A message from a buyer alone establishes none of the provider states.
+
+For a changed or revoked scope, use the provider's official connection flow for the same account. Resume from the saved order reference after the account is connected. If the order reference resolves to several records, disambiguate by a property the user supplied and withhold any unrelated customer data. Pair this skill with the relevant sales or support skill for the business interpretation.
 
 ---
 
