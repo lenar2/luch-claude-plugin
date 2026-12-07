@@ -1,7 +1,6 @@
 ---
 name: luch-workflows
-description: 'Coordinate a multi-step authorized workflow across browser, server, files and computer with live evidence,
-  rollback and explicit permission. RU: многошаговые задачи, проверка результата, контроль действий.'
+description: "Coordinate a multi-step authorized workflow across browser, server, files and computer with live evidence, rollback and explicit permission. RU: многошаговые задачи, проверка результата, контроль действий. Use when one person's reply determines a later action in another service. RU: договорись с преподавателем о переносе, дождись ответа и обнови встречу."
 ---
 
 Use the operations exposed by the current host for the authenticated account and selected resource. Report `NOT_AVAILABLE` or `NOT_RUN` when the required operation or grant is missing. Keep the task within the same account.
@@ -46,3 +45,7 @@ Complete a multi-step goal across existing services, preserving task identity an
 
 ## Общий принцип
 Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
+
+## Reschedule an agreed class
+
+When asked to move a class after the tutor replies, identify the existing conversation and calendar event. Keep the proposed time and the confirmed time separate. Check the reply in that conversation and recheck the calendar slot before changing the existing event. Report the time shown on the saved event. If you only have permission to draft, leave the proposal in the requested draft location.

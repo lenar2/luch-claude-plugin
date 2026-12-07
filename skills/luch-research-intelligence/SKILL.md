@@ -1,6 +1,6 @@
 ---
 name: luch-research-intelligence
-description: "Produce decision-grade research using dated primary sources, structured evidence and independent synthesis."
+description: "Produce decision-grade research using dated primary sources, structured evidence and independent synthesis. Use when asked to compare sources, explain where they disagree and link the evidence for each claim. RU: сопоставить два источника и показать, на чём основан каждый вывод."
 ---
 # Research Intelligence / luch-research-intelligence
 

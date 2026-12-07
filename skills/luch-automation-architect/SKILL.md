@@ -1,6 +1,6 @@
 ---
 name: luch-automation-architect
-description: "Turn recurring intent into an executable event or schedule workflow using the existing task engine."
+description: "Turn recurring intent into an executable event or schedule workflow using the existing task engine. Use for a recurring stock check or waiting for a reply that should trigger an authorized follow-up. RU: следи за остатками, дождись ответа и продолжи."
 ---
 # Automation Architect / luch-automation-architect
 

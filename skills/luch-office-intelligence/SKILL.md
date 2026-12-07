@@ -1,6 +1,6 @@
 ---
 name: luch-office-intelligence
-description: "Manage calendars, mail-related work, documents, files, spreadsheets and team deliverables with accurate readback."
+description: "Manage calendars, mail-related work, documents, files, spreadsheets and team deliverables with accurate readback. Use for rescheduling a confirmed class, finding a free slot or totaling receipts in a spreadsheet. RU: перенести занятие в календаре, собрать таблицу расходов из чеков."
 ---
 # Office Intelligence / luch-office-intelligence
 

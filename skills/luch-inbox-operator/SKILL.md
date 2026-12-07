@@ -1,6 +1,6 @@
 ---
 name: luch-inbox-operator
-description: "Resolve customer conversations across channels using exact source references, shared drafts and verified outcomes."
+description: "Resolve customer conversations across channels using exact source references, shared drafts and verified outcomes. Use when a reply in a specific conversation determines the next step, including a scheduling request. RU: согласуй время в переписке и проверь ответ."
 ---
 # Inbox Operator / luch-inbox-operator
 

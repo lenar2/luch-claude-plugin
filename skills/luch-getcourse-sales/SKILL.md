@@ -1,11 +1,11 @@
 ---
 name: luch-getcourse-sales
-description: "Manage a school's sales, subscription, payment, learning and access lifecycle using verified GetCourse state."
+description: "Manage a school's sales, subscription, payment and purchased-access lifecycle using verified GetCourse state. Use for a member who paid to renew but cannot open the course, or an access period that ended early. RU: оплату за продление списали, а уроки всё ещё закрыты."
 ---
 # GetCourse Sales Lifecycle / luch-getcourse-sales
 
 ## Когда применять
-Manage a school's sales, subscription, payment, learning and access lifecycle using verified GetCourse state.
+Manage a school's sales, subscription, payment and purchased-access lifecycle using verified GetCourse state.
 Ключевые намерения (RU/EN): getcourse, геткурс, онлайн школа, оплатил, не выдан доступ, продление клуба, курс, student, course access, subscription.
 
 ## Профессиональный порядок работы
@@ -27,3 +27,5 @@ Two callbacks reference the same settlement for one student and one renewal. Rec
 
 ## Общий принцип
 Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
+
+Use luch-school-curator for assignment feedback, teaching questions, progress and certificate criteria. Keep a paid renewal with closed lessons in GetCourse Sales. Verify the payment, its order and the learner’s current enrollment or access period before drawing a conclusion.

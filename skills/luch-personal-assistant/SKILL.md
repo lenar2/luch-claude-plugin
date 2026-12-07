@@ -1,6 +1,6 @@
 ---
 name: luch-personal-assistant
-description: "Execute everyday tasks with preferences, current availability and a verified practical result."
+description: "Execute everyday tasks with preferences, current availability and a verified practical result. Use for asking a clinic about an appointment or finding a slot by phone. RU: позвони в стоматологию и узнай, примут ли завтра после двух."
 ---
 # Personal Assistant / luch-personal-assistant
 

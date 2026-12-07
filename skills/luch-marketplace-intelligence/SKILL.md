@@ -1,6 +1,6 @@
 ---
 name: luch-marketplace-intelligence
-description: "Improve seller net profit across authorized marketplace accounts using inventory, advertising and payout evidence."
+description: "Improve seller net profit across authorized marketplace accounts using inventory, advertising and payout evidence. Use for planning a supplier order from stock, demand and delivery lead time, or reconciling a seller payout with returns. RU: сколько и когда закупать, почему выплата за товары меньше ожидаемой."
 ---
 # Marketplace Intelligence / luch-marketplace-intelligence
 
