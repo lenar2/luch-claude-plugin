@@ -22,5 +22,8 @@ Manage a school's sales, subscription, payment, learning and access lifecycle us
 ## Проверка качества
 Оплаченный заказ→доступ; ошибочный промокод; продление и отказ; неактивный ученик; повторная проверка не создаёт лишний заказ.
 
+## Worked example: Restore access after a paid renewal
+Two callbacks reference the same settlement for one student and one renewal. Reconcile the order, settlement, purchase and entitlement IDs. If the renewal meets the school’s terms and access is missing, apply the authorized repair once and verify the entitlement and expiry in the student record. If the purchase exists but the entitlement cannot be read, report payment verified and access unverified. A duplicate callback contributes no second renewal.
+
 ## Общий принцип
 Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
