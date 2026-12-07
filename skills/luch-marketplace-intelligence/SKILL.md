@@ -22,5 +22,8 @@ Improve seller net profit across authorized marketplace accounts using inventory
 ## Проверка качества
 Сверка отчёта продавца до суммы; изменение тестовой карточки/остатка без дубля; результат и расход рекламы проверены.
 
+## Worked example: Reconcile one seller settlement
+For one SKU and settlement period, suppose sales total $1,000, refunds $100, fees $120, fulfillment $80, advertising $50 and goods cost $300. The contribution before overhead and taxes is $350. Preserve the seller statement’s sign convention and check whether reported sales already include refunds. If advertising is unavailable, report $400 before advertising and identify the missing spend. Keep payout timing differences separate from operating costs.
+
 ## Общий принцип
 Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
