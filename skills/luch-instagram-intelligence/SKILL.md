@@ -22,5 +22,8 @@ Grow a linked professional Instagram account through content, conversations, ana
 ## Проверка качества
 Сценарий комментарий→разрешённый Direct→проверенная сделка, опубликованный материал, аналитика с периодом, отсутствие неподтверждённой атрибуции.
 
+## Worked example: Attribute paid orders to a Reel
+A Reel has eight comments and two settled $40 orders. Only one order links to a conversation from that Reel. Join the media, conversation, order and settlement IDs. Report one matched order worth $40 and one $40 order with an unknown source. If payment records are unavailable, report the verified inquiries and leave paid revenue unknown.
+
 ## Общий принцип
 Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
