@@ -22,5 +22,8 @@ Connect content, customer conversation, deal, order, payment and entitlement int
 ## Проверка качества
 Один реальный сквозной кейс Instagram→Inbox→CRM→GetCourse→оплата→доступ, с измеримой экономикой и отсутствием дублированного эффекта.
 
+## Worked example: Trace a renewal across services
+One $120 settlement appears once in checkout and twice in the event feed. A $20 refund links to the same order. Deduplicate by the settlement and refund IDs, then report $100 net collected before fees. Verify delivery in the entitlement system separately. If the Instagram conversation cannot be linked to the order, include the $100 in collections and leave campaign attribution open.
+
 ## Общий принцип
 Сначала выбирай подходящий метод и проверяй реально доступные инструменты текущего клиента. Имена требований и примеры не создают полномочия. Используй уже данное поручение и существующие права; не добавляй согласования рутинных обратимых действий. Подтверждай конечный результат, не только отправку запроса. При неизвестном результате сверяй исходный идентификатор перед повтором. Не переноси данные между аккаунтами.
